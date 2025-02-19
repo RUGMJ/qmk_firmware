@@ -27,7 +27,7 @@ combo_t key_combos[] = {
 };
 
 layer_state_t layer_state_set_user(layer_state_t state) {
-    uint8_t current_layer = get_highest_layer(state);
+    uint8_t current_layer = get_highest_layer(state | default_layer_state);
 
     uint8_t data[32] = {0};
 
