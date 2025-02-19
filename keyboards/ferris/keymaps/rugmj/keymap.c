@@ -56,36 +56,36 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                                                KC_LEFT_THUMB_1 , KC_LEFT_THUMB_2 ,     KC_RIGHT_THUMB_1 , KC_RIGHT_THUMB_2
 ),
 
-//    ┌───┬───┬───┬───┬───┐   ┌─────┬─────┬─────┬─────┬───────────────┐
-//    │ { │ & │ * │ ( │ } │   │     │     │     │     │ QK_LAYER_LOCK │
-//    ├───┼───┼───┼───┼───┤   ├─────┼─────┼─────┼─────┼───────────────┤
-//    │ : │ $ │ % │ ^ │ + │   │     │     │     │     │               │
-//    ├───┼───┼───┼───┼───┤   ├─────┼─────┼─────┼─────┼───────────────┤
-//    │ ~ │ ! │ @ │ # │ | │   │     │     │     │     │               │
-//    └───┴───┴───┼───┼───┤   ├─────┼─────┼─────┴─────┴───────────────┘
-//                │ ) │ _ │   │     │     │
-//                └───┴───┘   └─────┴─────┘
+//    ┌───┬───┬───┬───┬───┐   ┌─────┬──────┬─────┬─────┬───────────────┐
+//    │ { │ & │ * │ ( │ } │   │     │      │     │     │ QK_LAYER_LOCK │
+//    ├───┼───┼───┼───┼───┤   ├─────┼──────┼─────┼─────┼───────────────┤
+//    │ : │ $ │ % │ ^ │ + │   │     │      │     │     │               │
+//    ├───┼───┼───┼───┼───┤   ├─────┼──────┼─────┼─────┼───────────────┤
+//    │ ~ │ ! │ @ │ # │ | │   │     │      │     │     │               │
+//    └───┴───┴───┼───┼───┤   ├─────┼──────┼─────┴─────┴───────────────┘
+//                │ ) │ _ │   │ ent │ bspc │
+//                └───┴───┘   └─────┴──────┘
 [_SYMBOL] = LAYOUT_split_3x5_2(
-  KC_LEFT_CURLY_BRACE , KC_AMPERSAND , KC_ASTERISK , KC_LEFT_PAREN  , KC_RIGHT_CURLY_BRACE ,     KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS , QK_LAYER_LOCK,
-  KC_COLON            , KC_DOLLAR    , KC_PERCENT  , KC_CIRCUMFLEX  , KC_PLUS              ,     KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS      ,
-  KC_TILDE            , KC_EXCLAIM   , KC_AT       , KC_HASH        , KC_PIPE              ,     KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS      ,
-                                                     KC_RIGHT_PAREN , KC_UNDERSCORE        ,     KC_TRNS , KC_TRNS
+  KC_LEFT_CURLY_BRACE , KC_AMPERSAND , KC_ASTERISK , KC_LEFT_PAREN  , KC_RIGHT_CURLY_BRACE ,     KC_TRNS  , KC_TRNS , KC_TRNS , KC_TRNS , QK_LAYER_LOCK,
+  KC_COLON            , KC_DOLLAR    , KC_PERCENT  , KC_CIRCUMFLEX  , KC_PLUS              ,     KC_TRNS  , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS      ,
+  KC_TILDE            , KC_EXCLAIM   , KC_AT       , KC_HASH        , KC_PIPE              ,     KC_TRNS  , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS      ,
+                                                     KC_RIGHT_PAREN , KC_UNDERSCORE        ,     KC_ENTER , KC_BSPC
 ),
 
-//    ┌───┬───┬───┬───┬───┐   ┌─────┬─────┬─────┬─────┬───────────────┐
-//    │ [ │ 7 │ 8 │ 9 │ ] │   │     │     │     │     │ QK_LAYER_LOCK │
-//    ├───┼───┼───┼───┼───┤   ├─────┼─────┼─────┼─────┼───────────────┤
-//    │ ; │ 4 │ 5 │ 6 │ = │   │     │     │     │     │               │
-//    ├───┼───┼───┼───┼───┤   ├─────┼─────┼─────┼─────┼───────────────┤
-//    │ ` │ 1 │ 2 │ 3 │ \ │   │     │     │     │     │               │
-//    └───┴───┴───┼───┼───┤   ├─────┼─────┼─────┴─────┴───────────────┘
-//                │ 0 │ - │   │     │     │
-//                └───┴───┘   └─────┴─────┘
+//    ┌───┬───┬───┬───┬───┐   ┌─────┬──────┬─────┬─────┬───────────────┐
+//    │ [ │ 7 │ 8 │ 9 │ ] │   │     │      │     │     │ QK_LAYER_LOCK │
+//    ├───┼───┼───┼───┼───┤   ├─────┼──────┼─────┼─────┼───────────────┤
+//    │ ; │ 4 │ 5 │ 6 │ = │   │     │      │     │     │               │
+//    ├───┼───┼───┼───┼───┤   ├─────┼──────┼─────┼─────┼───────────────┤
+//    │ ` │ 1 │ 2 │ 3 │ \ │   │     │      │     │     │               │
+//    └───┴───┴───┼───┼───┤   ├─────┼──────┼─────┴─────┴───────────────┘
+//                │ 0 │ - │   │ ent │ bspc │
+//                └───┴───┘   └─────┴──────┘
 [_NUMBER] = LAYOUT_split_3x5_2(
-  KC_LEFT_BRACKET , KC_7 , KC_8 , KC_9 , KC_RIGHT_BRACKET ,     KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS , QK_LAYER_LOCK,
-  KC_SCLN         , KC_4 , KC_5 , KC_6 , KC_EQUAL         ,     KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS      ,
-  KC_GRAVE        , KC_1 , KC_2 , KC_3 , KC_BACKSLASH     ,     KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS      ,
-                                  KC_0 , KC_MINUS         ,     KC_TRNS , KC_TRNS
+  KC_LEFT_BRACKET , KC_7 , KC_8 , KC_9 , KC_RIGHT_BRACKET ,     KC_TRNS  , KC_TRNS , KC_TRNS , KC_TRNS , QK_LAYER_LOCK,
+  KC_SCLN         , KC_4 , KC_5 , KC_6 , KC_EQUAL         ,     KC_TRNS  , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS      ,
+  KC_GRAVE        , KC_1 , KC_2 , KC_3 , KC_BACKSLASH     ,     KC_TRNS  , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS      ,
+                                  KC_0 , KC_MINUS         ,     KC_ENTER , KC_BSPC
 ),
 
 //    ┌───────────────┬─────┬─────┬─────┬─────┐   ┌─────┬──────┬──────┬──────┬──────┐
@@ -95,13 +95,13 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 //    ├───────────────┼─────┼─────┼─────┼─────┤   ├─────┼──────┼──────┼──────┼──────┤
 //    │               │     │     │     │     │   │     │      │ pgdn │ pgup │      │
 //    └───────────────┴─────┴─────┼─────┼─────┤   ├─────┼──────┼──────┴──────┴──────┘
-//                                │     │     │   │     │ bspc │
+//                                │     │     │   │ ent │ bspc │
 //                                └─────┴─────┘   └─────┴──────┘
 [_NAV] = LAYOUT_split_3x5_2(
-  QK_LAYER_LOCK , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS ,     KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS ,
-  KC_TRNS       , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS ,     KC_TRNS , KC_LEFT , KC_DOWN , KC_UP   , KC_RIGHT,
-  KC_TRNS       , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS ,     KC_TRNS , KC_TRNS , KC_PGDN , KC_PGUP , KC_TRNS ,
-                                      KC_TRNS , KC_TRNS ,     KC_TRNS , KC_BSPC
+  QK_LAYER_LOCK , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS ,     KC_TRNS  , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS ,
+  KC_TRNS       , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS ,     KC_TRNS  , KC_LEFT , KC_DOWN , KC_UP   , KC_RIGHT,
+  KC_TRNS       , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS ,     KC_TRNS  , KC_TRNS , KC_PGDN , KC_PGUP , KC_TRNS ,
+                                      KC_TRNS , KC_TRNS ,     KC_ENTER , KC_BSPC
 ),
 
 //    ┌───────────────┬─────┬─────┬─────┬─────┐   ┌──────┬──────┬──────┬──────┬──────┐
@@ -111,29 +111,29 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 //    ├───────────────┼─────┼─────┼─────┼─────┤   ├──────┼──────┼──────┼──────┼──────┤
 //    │               │     │     │     │     │   │      │      │      │      │      │
 //    └───────────────┴─────┴─────┼─────┼─────┤   ├──────┼──────┼──────┴──────┴──────┘
-//                                │     │     │   │ mute │ mply │
+//                                │ spc │ esc │   │ mute │ mply │
 //                                └─────┴─────┘   └──────┴──────┘
 [_MEDIA] = LAYOUT_split_3x5_2(
   QK_LAYER_LOCK , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS ,     KC_TRNS       , KC_TRNS             , KC_TRNS           , KC_TRNS         , KC_TRNS            ,
   KC_TRNS       , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS ,     KC_TRNS       , KC_MEDIA_PREV_TRACK , KC_AUDIO_VOL_DOWN , KC_AUDIO_VOL_UP , KC_MEDIA_NEXT_TRACK,
   KC_TRNS       , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS ,     KC_TRNS       , KC_TRNS             , KC_TRNS           , KC_TRNS         , KC_TRNS            ,
-                                      KC_TRNS , KC_TRNS ,     KC_AUDIO_MUTE , KC_MEDIA_PLAY_PAUSE
+                                      KC_SPC  , KC_ESC  ,     KC_AUDIO_MUTE , KC_MEDIA_PLAY_PAUSE
 ),
 
-//    ┌─────┬────┬────┬─────┬─────┐   ┌─────┬─────┬─────┬─────┬───────────────┐
-//    │ f12 │ f7 │ f8 │ f9  │ f15 │   │     │     │     │     │ QK_LAYER_LOCK │
-//    ├─────┼────┼────┼─────┼─────┤   ├─────┼─────┼─────┼─────┼───────────────┤
-//    │ f11 │ f4 │ f5 │ f6  │ f14 │   │     │     │     │     │               │
-//    ├─────┼────┼────┼─────┼─────┤   ├─────┼─────┼─────┼─────┼───────────────┤
-//    │ f10 │ f1 │ f2 │ f3  │ f13 │   │     │     │     │     │               │
-//    └─────┴────┴────┼─────┼─────┤   ├─────┼─────┼─────┴─────┴───────────────┘
-//                    │ f16 │ f17 │   │     │     │
-//                    └─────┴─────┘   └─────┴─────┘
+//    ┌─────┬────┬────┬─────┬─────┐   ┌─────┬──────┬─────┬─────┬───────────────┐
+//    │ f12 │ f7 │ f8 │ f9  │ f15 │   │     │      │     │     │ QK_LAYER_LOCK │
+//    ├─────┼────┼────┼─────┼─────┤   ├─────┼──────┼─────┼─────┼───────────────┤
+//    │ f11 │ f4 │ f5 │ f6  │ f14 │   │     │      │     │     │               │
+//    ├─────┼────┼────┼─────┼─────┤   ├─────┼──────┼─────┼─────┼───────────────┤
+//    │ f10 │ f1 │ f2 │ f3  │ f13 │   │     │      │     │     │               │
+//    └─────┴────┴────┼─────┼─────┤   ├─────┼──────┼─────┴─────┴───────────────┘
+//                    │ f16 │ f17 │   │ ent │ bspc │
+//                    └─────┴─────┘   └─────┴──────┘
 [_FUNCTION] = LAYOUT_split_3x5_2(
-  KC_F12 , KC_F7 , KC_F8 , KC_F9  , KC_F15 ,     KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS , QK_LAYER_LOCK,
-  KC_F11 , KC_F4 , KC_F5 , KC_F6  , KC_F14 ,     KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS      ,
-  KC_F10 , KC_F1 , KC_F2 , KC_F3  , KC_F13 ,     KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS      ,
-                           KC_F16 , KC_F17 ,     KC_TRNS , KC_TRNS
+  KC_F12 , KC_F7 , KC_F8 , KC_F9  , KC_F15 ,     KC_TRNS  , KC_TRNS , KC_TRNS , KC_TRNS , QK_LAYER_LOCK,
+  KC_F11 , KC_F4 , KC_F5 , KC_F6  , KC_F14 ,     KC_TRNS  , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS      ,
+  KC_F10 , KC_F1 , KC_F2 , KC_F3  , KC_F13 ,     KC_TRNS  , KC_TRNS , KC_TRNS , KC_TRNS , KC_TRNS      ,
+                           KC_F16 , KC_F17 ,     KC_ENTER , KC_BSPC
 ),
 
 //    ┌────┬────┬───────────┬────┬────┐   ┌────┬────┬────┬────┬─────────┐
