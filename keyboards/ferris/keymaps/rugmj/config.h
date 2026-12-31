@@ -1,3 +1,6 @@
+// Copyright 2026 Matthew Jones (@rugmj)
+// SPDX-License-Identifier: GPL-2.0-or-later
+
 #pragma once
 // Set the mouse settings to a comfortable speed/accuracy trade-off,
 // assuming a screen refresh rate of 60 Htz or higher
