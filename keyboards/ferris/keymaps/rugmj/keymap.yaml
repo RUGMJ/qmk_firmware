@@ -1,0 +1,270 @@
+layout: {qmk_keyboard: ferris/sweep, layout_name: LAYOUT_split_3x5_2}
+layers:
+  Base:
+  - [Q, W, E, R, T, Y, U, I, O, P]
+  - - {t: A, h: LGUI}
+    - {t: S, h: LALT}
+    - {t: D, h: LCTL}
+    - {t: F, h: LSFT}
+    - G
+    - H
+    - {t: J, h: LSFT}
+    - {t: K, h: LCTL}
+    - {t: L, h: LALT}
+    - {t: '''', h: LGUI}
+  - [Z, X, C, V, B, N, M, ',', ., /]
+  -
+    - {t: $$mdi:keyboard-space$$, h: Navigation}
+    - Esc
+    - {t: $$mdi:keyboard-return$$, h: Symbol}
+    - {t: $$mdi:backspace$$, h: Number}
+  Symbol:
+  - - '{'
+    - '&'
+    - '*'
+    - (
+    - '}'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - $$mdi:lock$$
+  - - ':'
+    - $
+    - '%'
+    - ^
+    - +
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - '~'
+    - '!'
+    - '@'
+    - '#'
+    - '|'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - )
+    - _
+    - {h: Symbol, type: held}
+    - {t: $$mdi:backspace$$, h: Number}
+  Number:
+  - - '['
+    - '7'
+    - '8'
+    - '9'
+    - ']'
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - $$mdi:lock$$
+  - - ;
+    - '4'
+    - '5'
+    - '6'
+    - '='
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - '`'
+    - '1'
+    - '2'
+    - '3'
+    - \
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - '0'
+    - '-'
+    - {t: $$mdi:keyboard-space$$, h: Symbol}
+    - {h: Number, type: held}
+  Navigation:
+  - - $$mdi:lock$$
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - $$mdi:arrow-left$$
+    - $$mdi:arrow-down$$
+    - $$mdi:arrow-up$$
+    - $$mdi:arrow-right$$
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - PGDN
+    - PGUP
+    - {t: ▽, type: trans}
+  - - {t: $$mdi:keyboard-space$$, h: Navigation, type: held}
+    - Esc
+    - {t: ▽, type: trans}
+    - $$mdi:backspace$$
+  Media:
+  - - $$mdi:lock$$
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - $$mdi:skip-previous$$
+    - $$mdi:volume-minus$$
+    - $$mdi:volume-plus$$
+    - $$mdi:skip-next$$
+  - - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - {t: ▽, type: held}
+    - {t: ▽, type: held}
+    - $$mdi:volume-mute$$
+    - $$mdi:play-pause$$
+  Function:
+  - - F12
+    - F7
+    - F8
+    - F9
+    - F15
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - $$mdi:lock$$
+  - - F11
+    - F4
+    - F5
+    - F6
+    - F14
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - F10
+    - F1
+    - F2
+    - F3
+    - F13
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  - - F16
+    - F17
+    - {t: ▽, type: held}
+    - {t: ▽, type: held}
+  Menu:
+  - - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - BOOT
+  - - null
+    - null
+    - Game
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  - - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+    - null
+  - - null
+    - null
+    - null
+    - null
+  Game:
+  - - Tab
+    - Q
+    - W
+    - E
+    - R
+    - Base
+    - Y
+    - U
+    - I
+    - P
+  - - Shift
+    - A
+    - S
+    - D
+    - F
+    - G
+    - H
+    - J
+    - K
+    - L
+  - - Ctrl
+    - Z
+    - X
+    - C
+    - V
+    - B
+    - N
+    - M
+    - ','
+    - .
+    - $$mdi:keyboard-space$$
+    - Esc
+    - $$mdi:keyboard-return$$
+    - $$mdi:backspace$$
+combos:
+  - {p: [30, 31], k: {t: "$$mdi:keyboard-tab$$", h: "Media"}, l: ["Base"], a: bottom, offset: 0.4, width: 60 }
+  - { p: [ 32, 33 ], k: {h: "Function"}, l: [ "Base" ], a: bottom, offset: 0.4, width: 75 }
+draw_config:
+  dark_mode: auto
